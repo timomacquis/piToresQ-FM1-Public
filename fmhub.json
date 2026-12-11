@@ -5,7 +5,7 @@
   "kinds": [
     "drums"
   ],
-  "image": "https://github.com/timomacquis/piToresQ-FM1-Public/blob/main/screenshots/fm1-mixer.jpg",
+  "image": "https://raw.githubusercontent.com/timomacquis/piToresQ-FM1-Public/refs/heads/main/screenshots/fm1-mixer.jpg",
   "color": "#B6C4CF",
   "cheat": "https://github.com/timomacquis/piToresQ-FM1-Public/releases/download/v0.1.2/piToresQ-FM1-User-Guide-EN.pdf"
 }
