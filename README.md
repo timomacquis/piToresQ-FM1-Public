@@ -4,6 +4,20 @@
 
 The Windows and Android companion apps connect to the FM-1 over USB. Use them to import Microtonic presets, back up or restore your preset bank as a ZIP file, or view the FM-1 screen and listen to its stereo audio.
 
+## Screenshots
+
+**FM-1 hardware · Light interface**
+
+<p>
+  <img src="screenshots/fm1-mixer.jpg" width="216" alt="FM-1 eight-voice mixer">
+  <img src="screenshots/fm1-sequencer.jpg" width="216" alt="FM-1 sequencer with a colored grid and playhead">
+  <img src="screenshots/fm1-knob-zoom.jpg" width="216" alt="FM-1 feedback knob in zoom view">
+</p>
+
+**Windows companion app**
+
+<img src="screenshots/windows-companion.jpg" width="420" alt="Windows companion app with preset import, screen mirroring, and bank backup controls">
+
 ## Quick start
 
 1. Back up your presets before updating the firmware. Use M-Flasher to install the firmware file for the M-VAVE FM-1.
@@ -21,4 +35,4 @@ The original πToresQ FM-1 components are distributed in binary form under the [
 
 Required Notice: Copyright (c) 2026 Timo
 
-Proprietary source code is not published in this repository. Third-party components retain their respective licenses, including MPL-2.0. Corresponding source and notices for covered components must accompany the distribution or be made available as required by their licenses.
+Proprietary source code is not published in this repository. Third-party components retain their respective licenses, including MPL-2.0. [Corresponding MPL-2.0 source and third-party notices](https://github.com/timomacquis/piToresQ-FM1-Public/releases/download/v0.1.2/piToresQ-FM1-0.1.2-MPL-Sources-and-Notices.zip) are provided with the release.
