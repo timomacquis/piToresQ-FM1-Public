@@ -1,0 +1,11 @@
+{
+  "displayname": "πToresQ FM-1",
+  "what": "An eight-voice drum synthesizer with a 16-step sequencer, 12 patterns per kit, reverb and delay. Windows and Android companion apps support preset import, bank backup, screen mirroring and stereo USB audio.",
+  "author": "Timo",
+  "kinds": [
+    "drums"
+  ],
+  "image": "screenshots/fm1-mixer.jpg",
+  "color": "#B6C4CF",
+  "cheat": "https://github.com/timomacquis/piToresQ-FM1-Public/releases/download/v0.1.2/piToresQ-FM1-User-Guide-EN.pdf"
+}
